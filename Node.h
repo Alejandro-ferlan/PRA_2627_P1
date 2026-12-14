@@ -3,11 +3,12 @@
 
 #include <ostream>
 
+// Nodo de una secuencia enlazada.
 template <typename T>
 class Node {
     public:
-        T data;
-        Node<T>* next;
+        T data;          // elemento guardado
+        Node<T>* next;   // siguiente nodo (nullptr si es el ultimo)
 
         Node(T data, Node<T>* next = nullptr) {
             this->data = data;
